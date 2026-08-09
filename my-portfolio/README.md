@@ -1,36 +1,88 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🌿 Subodhi Kanjula — Personal Portfolio
 
-## Getting Started
+An animated, modern, and professional web portfolio for **Subodhi Kanjula**, a Development Studies Undergraduate and ICT Enthusiast at the University of Kelaniya, Sri Lanka.
 
-First, run the development server:
+Built with **Next.js 15**, **TypeScript**, **Tailwind CSS**, and **Framer Motion**, featuring a visual aesthetic tailored to Sustainable Development, Community Empowerment, ICT for Development (ICT4D), and Digital Transformation.
+
+---
+
+## 👤 About Subodhi Kanjula
+
+- **Role**: Development Studies Undergraduate | ICT Enthusiast
+- **University**: University of Kelaniya, Sri Lanka
+- **Main Academic Qualification**: B.A. (Hons) in Development Studies
+- **Additional Qualification**: Diploma of Information Communication Technology
+- **Professional Background**: Former Business Coordinator at Sadaharitha Plantations Limited (Embilipitiya, Sri Lanka)
+- **LinkedIn**: [subodhi-kanjula](https://linkedin.com/in/subodhi-kanjula)
+
+---
+
+## ✨ Features & Portfolio Sections
+
+- 🌐 **Hero**: Animated headline, primary role badges, and interactive CTAs (*Explore My Work*, *Let's Connect*).
+- 📖 **About**: Split-layout biography with animated highlight cards (*Sustainable Development*, *ICT4D*, *Community Empowerment*, *Project Management*).
+- 💼 **Experience**: Detailed professional timeline card for Business Coordinator role at Sadaharitha Plantations Limited.
+- 🎓 **Education**: Academic qualification cards for B.A. (Hons) in Development Studies & Diploma of ICT at the University of Kelaniya.
+- 📜 **Certifications**: Modern animated cards for Alison Diplomas (*Modern HR Management* & *Modern Project Management*).
+- 🏆 **Featured Projects**:
+  - **Project Sasthira** *(Primary Featured Project)* — Six-month community development & poverty alleviation initiative (SDG 1 & SDG 2) with the Leo Club of University of Kelaniya.
+  - **D-Fence – Together Against Dengue** — Community health & environmental action project.
+  - **LumiGlow Cosmetics** — E-commerce web development platform (Joomla CMS).
+  - **Bakery Shop Website** — Interactive UI/UX showcase site (Joomla CMS).
+- 🤝 **Leadership & Community**: Highlights Co-Chair role for Project Sasthira & Executive Leadership Training.
+- 🛠️ **Skills & Capabilities**: 3 structured categories (Professional Skills, Technology & Digital Skills, Development Areas).
+- 📊 **What I Do**: 4 core capability cards covering Sustainable Development, Community Development, ICT4D, and Project Management.
+- 📬 **Contact Form & Footer**: Interactive contact message form, location details, LinkedIn integration, and back-to-top navigation.
+
+---
+
+## 🛠️ Tech Stack
+
+- **Framework**: [Next.js](https://nextjs.org/) (App Router, React 19)
+- **Language**: [TypeScript](https://www.typescriptlang.org/)
+- **Styling**: [Tailwind CSS v4](https://tailwindcss.com/)
+- **Animations**: [Framer Motion](https://www.framer.com/motion/)
+- **Icons**: [Lucide React](https://lucide.dev/)
+- **Design Inspiration**: NextMotion modern portfolio template
+
+---
+
+## 🚀 Getting Started
+
+First, clone the repository and install dependencies:
+
+```bash
+git clone https://github.com/ramesh-2003-krishan/NewPortFolio.git
+cd NewPortFolio/my-portfolio
+npm install
+```
+
+Run the development server:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) with your browser to view the application.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+---
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 📦 Build & Production Verification
 
-## Learn More
+To run TypeScript verification:
 
-To learn more about Next.js, take a look at the following resources:
+```bash
+npx tsc --noEmit
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+To build for production:
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+```bash
+npm run build
+```
 
-## Deploy on Vercel
+---
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## 📜 License
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+This project is open source and available under the [MIT License](LICENSE).
