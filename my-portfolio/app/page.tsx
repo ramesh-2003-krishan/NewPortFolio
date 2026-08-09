@@ -16,7 +16,7 @@ import { BackgroundGrid } from "@/components/ui/background-grid";
 
 export default function Home() {
   return (
-    <main className="relative min-h-screen bg-[#09090b] text-zinc-100 selection:bg-emerald-500 selection:text-white">
+    <main className="relative min-h-screen w-full overflow-x-hidden bg-[#09090b] text-zinc-100 selection:bg-emerald-500 selection:text-white">
       {/* Ambient Background Grid Visuals */}
       <BackgroundGrid />
 
