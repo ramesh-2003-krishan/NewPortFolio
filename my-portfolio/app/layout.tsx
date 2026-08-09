@@ -13,7 +13,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Subodhi Kanjula | Development Studies & ICT Portfolio",
+  title: "Subodhi Kanjula",
   description:
     "Portfolio of Subodhi Kanjula, B.A. (Hons) Development Studies Undergraduate & ICT Enthusiast at the University of Kelaniya. Exploring sustainable development, ICT4D, and digital transformation.",
   keywords: [
