@@ -1,0 +1,7 @@
+﻿components/contact.tsx(7,3): error TS2305: Module '"lucide-react"' has no exported member 'Github'.
+components/contact.tsx(8,3): error TS2305: Module '"lucide-react"' has no exported member 'Linkedin'.
+components/footer.tsx(4,19): error TS2305: Module '"lucide-react"' has no exported member 'Github'.
+components/footer.tsx(4,27): error TS2305: Module '"lucide-react"' has no exported member 'Linkedin'.
+components/hero.tsx(8,3): error TS2305: Module '"lucide-react"' has no exported member 'Github'.
+components/hero.tsx(9,3): error TS2305: Module '"lucide-react"' has no exported member 'Linkedin'.
+components/projects.tsx(6,3): error TS2305: Module '"lucide-react"' has no exported member 'Github'.
